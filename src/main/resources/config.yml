@@ -1,0 +1,15 @@
+# Set this to the UUID of the hidden owner. Leave blank to disable hidden-owner marking.
+hidden-owner-uuid: ""
+
+# Rank names and display prefixes. Edit as desired.
+ranks:
+  default:
+    prefix: "&7[Member]"
+  vip:
+    prefix: "&a[VIP]"
+  mvp:
+    prefix: "&b[MVP]"
+  epic:
+    prefix: "&6[EPIC]"
+# Initial rank assigned to players with no saved rank.
+default-rank: default
