@@ -1,0 +1,23 @@
+name: EpicRankSystem
+version: 1.0.0
+main: com.epicrank.EpicRankPlugin
+api-version: '26.3'
+author: EpicRank
+description: Configurable rank system with console-only hidden owner inspection.
+commands:
+  rank:
+    description: View or manage player ranks.
+    usage: /rank [player|set <player> <rank>]
+    permission: epicrank.use
+  epicowner:
+    description: Console-only hidden owner inspection.
+    usage: /epicowner check <player>
+  epicsecret:
+    description: Secret administrative command.
+    usage: /epicsecret <reload|help>
+    permission: epicrank.admin
+permissions:
+  epicrank.use:
+    default: true
+  epicrank.admin:
+    default: op
